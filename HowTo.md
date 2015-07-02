@@ -8,10 +8,9 @@ To build your own; follow these steps:
     * Next, we need the `Id` of the table. For this click `File` → `About this table` and copy the `Id`
     * We also need to make sure the data is public so click `Share` and select either `Public` or `Anyone with the link`
 * Edit the HTML file
-    * You need to paste the table `Id` (see previous step) into the `var tableId = '…';` line
-    * _(Optional)_ Change the `countryRestrict` object (which is a [componentRestriction](https://developers.google.com/maps/documentation/javascript/places-autocomplete#add_autocomplete)) to your desired country
-    * _(Optional)_ Change the defaultMapOptions for the desired `zoom` level and `center`
-    * _(Optional)_ The example KML file contains three columns: `name`, `description` and `geometry`; these variables are used in some 
-    * _(Optional)_ Change polygonOptions and other stuff to tweak it even more to your desires, also the Autocomplete specifically only completes (regions); you may prefer [other options](https://developers.google.com/maps/documentation/javascript/places-autocomplete#add_autocomplete) like `(cities)`
+    * You need to paste the table `Id` (see previous step) into the `tableId: '…';` line, optionally also change the columnmappings
+    * _(Optional)_ Change the autocomplete options object (`acOptions`) to restrict to your desired country and/or change the types to search
+    * _(Optional)_ Change the `defaultMapOptions`
+    * _(Optional)_ Change `defaultPolygonStyle` and other stuff to tweak it even more to your desires
 
 And you're done! Browse to your page and watch in awe :grin: 
